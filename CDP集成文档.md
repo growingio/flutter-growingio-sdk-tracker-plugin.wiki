@@ -7,11 +7,10 @@
 
 ```c
 dependencies:
-  growingio_sdk_tracker_plugin:
-    git:
-      ref: CDP
-      url: https://github.com/growingio/flutter-growingio-sdk-tracker-plugin.git
+  growingio_sdk_tracker_plugin: "1.0.0-cdp"
 ```
+
+请于 https://pub.dev/packages/growingio_sdk_tracker_plugin/versions 查看最新的cdp版本（带后缀cdp的）
 
 然后执行 `flutter pub get` 指令
 
