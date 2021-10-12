@@ -7,7 +7,7 @@
 
 ```c
 dependencies:
-  growingio_sdk_tracker_plugin: "1.0.0-cdp"
+  growingio_sdk_tracker_plugin: 1.0.0-cdp
 ```
 
 请于 https://pub.dev/packages/growingio_sdk_tracker_plugin/versions 查看最新的cdp版本（带后缀cdp的）
